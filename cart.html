@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>Your Cart</h1>
+
+<div id="cart-items"></div>
+
+<input
+    type="text"
+    id="coupon"
+    placeholder="Enter Coupon Code"
+>
+
+<button onclick="applyCoupon()">
+    Apply Coupon
+</button>
+
+<h2 id="total"></h2>
+
+<h2>Select Payment Method</h2>
+
+<select id="payment-method">
+
+    <option value="COD">
+        Cash on Delivery
+    </option>
+
+    <option value="UPI">
+        UPI
+    </option>
+
+    <option value="Card">
+        Credit / Debit Card
+    </option>
+
+</select>
+
+<button id="buy-btn">
+    Buy Now
+</button>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

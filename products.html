@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>Products</h1>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="wishlist.html">Wishlist</a>
+</nav>
+
+<button onclick="toggleDarkMode()" id="dark-btn">
+    🌙 Dark Mode
+</button>
+
+<input 
+    type="text"
+    id="search"
+    placeholder="Search Products..."
+    onkeyup="searchProducts()"
+>
+<div class="filter-buttons">
+
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('bag')">Bags</button>
+    <button onclick="filterProducts('jeans')">Jeans</button>
+    <button onclick="filterProducts('shoes')">Shoes</button>
+    <button onclick="filterProducts('earing')">Earing</button>
+    <button onclick="filterProducts('crocss')">Crocss</button>
+
+</div>
+
+<select onchange="sortProducts(this.value)" id="sort">
+    <option value="">Sort By</option>
+    <option value="low">Price: Low to High</option>
+    <option value="high">Price: High to Low</option>
+
+</select>
+
+<div class="product-container">
+<div class="product" data-category="bag" data-price="858">
+    <img src="images/bag1.jpg" width="200">
+    <h2>Bag for Women Black</h2>
+    <p>₹858</p>
+    <button onclick="addToCart('Black Bag', 858,'images/bag1.jpg' )"> Add to Cart </button>
+    <button onclick="addToWishlist('Black Bag', 858, 'images/bag1.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="bag"data-price="743">
+        <img src="images/bag2.jpg" width="200">
+        <h2>Bag for Women white</h2>
+        <p>₹743</p>
+        <button onclick="addToCart('White Stylish Bag ', 743, 'images/bag2.jpg')"> Add to Cart </button>
+         <button onclick="addToWishlist('White Bag', 743, 'images/bag2.jpg')"> ❤️ Wishlist </button>
+</div>
+        
+<div class="product" data-category="crocss" data-price="260">
+        <img src="images/crocss.jpg" width="200">
+        <h2>Crocss for Women Black</h2>
+        <p>₹260</p>
+        <button onclick="addToCart('Black Crocss', 260, 'images/crocss.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('Crocss', 260, 'images/crocss.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="earing" data-price="244">
+        <img src="images/earing.jpg" width="200">
+        <h2>Earing</h2>
+        <p>₹244</p>
+        <button onclick="addToCart('Earing', 244, 'images/earing.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('Earing', 244, 'images/earing.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="jeans" data-price="499">
+        <img src="images/jeans1.jpg" width="200">
+        <h2>Jeans for Women</h2>
+        <p>₹499</p>
+        <button onclick="addToCart('White Jeans', 499, 'images/jeans1.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('White jeans', 499, 'images/jeans1.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="jeans" data-price="540">
+        <img src="images/jeans2.jpg" width="200">
+        <h2>Jeans for Women Baggy</h2>
+        <p>₹540</p>
+        <button onclick="addToCart('Baggy Jeans', 540, 'images/jeans2.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('Baggy Jeans', 540, 'images/jeans2.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="shirt" data-price="349">
+        <img src="images/shirt.jpg" width="200">
+        <h2>Shirt for Women</h2>
+        <p>₹349</p>
+        <button onclick="addToCart('Stylish Shirt for Women', 349, 'images/shirt.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('Shirt for Women', 349, 'images/shirt.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="jeans" data-price="799">
+        <img src="images/jeans3.jpg" width="200">
+        <h2>Jeans for Men</h2>
+        <p>₹799</p>
+        <button onclick="addToCart('Jeans', 799, 'images/jeans3.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('Jeans', 799, 'images/jeans3.jpg')"> ❤️ Wishlist </button>
+</div>
+
+<div class="product" data-category="shoes" data-price="999">
+        <img src="images/shoes.jpg" width="200">
+        <h2>Shoes for Men</h2>
+        <p>₹999</p>
+        <button onclick="addToCart('Shoes', 999, 'images/shoes.jpg')"> Add to Cart</button>
+        <button onclick="addToWishlist('Shoes', 999, 'images/shoes.jpg')"> ❤️ Wishlist </button>
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
